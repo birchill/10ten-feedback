@@ -1,3 +1,10 @@
+# The 10ten app opens this form with fields filled in from the URL, e.g.
+# /discussions/new?category=bugs&what-happened=…&query=…&environment=…
+# See src/utils/feedback-urls.ts in birchill/10ten.
+#
+# Don't rename the field ids below, this file, or the "bugs" category slug
+# without updating the app. GitHub ignores unknown URL params, so the form
+# would just open empty.
 body:
   - type: markdown
     attributes:
